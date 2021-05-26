@@ -1,11 +1,12 @@
-Welcome to the untitled Gameboy game (it's a work in progress) wiki!
+### Welcome to the untitled Gameboy game (it's a work in progress) wiki!
 
-Here we have written down whatever information, references and description we found about the original 1989 Gameboy hardware, along with the documentation for our codes.
+
+Here we have written down whatever information, references and description we found about the original 1989 Gameboy hardware, along with the documentation for our codes. 
 
 If you found any despondencies, please do let us know. We're still slowly learning and are making mistakes along the way.
 
 **Information about the project:**
-<be> Hardware: 1989 Nintendo Gameboy
+<br> Hardware: 1989 Nintendo Gameboy
 <br> Language: GBZ80 Assembly
 
 Game genre: A top-down shooter
