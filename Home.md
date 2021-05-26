@@ -5,7 +5,7 @@ Here we have written down whatever information, references and description we fo
 If you found any despondencies, please do let us know. We're still slowly learning and are making mistakes along the way.
 
 **Information about the project:**
-Hardware: 1989 Nintendo Gameboy
+<be> Hardware: 1989 Nintendo Gameboy
 <br> Language: GBZ80 Assembly
 
 Game genre: A top-down shooter
