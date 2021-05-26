@@ -28,11 +28,11 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 | $C000 - $DFFF | Work RAM (WRAM) | 8kb, able to read and write into it. | Built into Gameboy |
 | $E000 - $FDFF | Echo Work RAM | 8kb, just a mirror of WRAM, use unknown. | Built into Gameboy |
 | $FE00 - $FE9F | Sprite attribute table (OAM RAM) | 160b, stores sprites data such as rendering pos, flags eg. | Gameboy? |
-| $FF00 - $FF7F | I/O Ports | ----- | Gameboy? |
+| $FF00 - $FF7F | I/O Registers | Registers to deal with input/output like buttons eg. | Gameboy? |
 | $FF80 - $FFFE | High RAM (HRAM) | Smaller than WRAM, but faster. Can be written and read. | Gameboy? |
-| $FFFF | Interrupt register | Just takes note on whether to enable interrupts or not. | Gameboy? |
+| $FFFF | Interrupt register | Just takes note on which interrupts to enable. | Gameboy? |
 
-**Boot rom:**
+**Boot ROM:**
 <br> 256B of instructions built into the CPU of the Game Boy. Used to initialise the console and compare the Nintendo logo in the Boot ROM to the Nintendo logo in the cartridge for copyright and legal reasons. During boot-up, this area is reserved for the Boot ROM located in the Game Boy's CPU. After boot-up, the normal memory in ROM is then loaded in. [More info](https://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM)
 
 **ROM Bank 0 (ROM0):**
@@ -45,6 +45,24 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 **Echo Work RAM:**
 <br> A copy of the Work RAM. Any data in the Work RAM will be copied into this area and vice versa. Its purpose is unknown. Game programmers should NOT use these memory addresses.
 
+**HRAM vs WRAM vs ROM**
+* ROM is read-only memory, suited for codes or variables that are just for reading like storing the tile map data, sprite data eg.
+* HRAM and WRAM, can be written to
+* HRAM is smaller than WRAM but a lot faster, good for storing variables that are called in numerous places in the code
+* Typically try placing variables in WRAM by default and move them to HRAM is got significant improvement
+* Also during DMA transfer (transfer data to OAM), CPU can only access HRAM
+
 **References for the memory layout:**
 * https://gbdev.gg8.se/wiki/articles/Memory_Map
 * http://hisimon.dk/misc/pandocs/
+
+
+# CPU Architecture 
+
+**Processor:**
+* 8-bit processor, thus, can generally only process 8 bit at once
+* 8-bit data bus can only transfer data 8-bit at a time, so numbers 0 - 255
+* 16-bit address bus, so memory address can go from 0 - 65535 or 64kb
+* 8-bit accumulator, most operations like addition, subtraction eg, will go through the accumulator, which only register _a_ can handle
+* 16-bit stack, the stack stores 16-bit numbers
+* Registers A-F are 8-bit, can store and load 8-bit numbers. Can also combine registers (AF, BC, DE, HL) to make it 16 bits.
