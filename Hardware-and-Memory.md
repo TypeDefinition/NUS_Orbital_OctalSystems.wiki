@@ -33,17 +33,17 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 | $FFFF | Interrupt register | Just takes note on whether to enable interrupts or not. | Gameboy? |
 
 **Boot rom:**
-256B of instructions built into the CPU of the Game Boy. Used to initialise the console and compare the Nintendo logo in the Boot ROM to the Nintendo logo in the cartridge for copyright and legal reasons. During boot-up, this area is reserved for the Boot ROM located in the Game Boy's CPU. After boot-up, the normal memory in ROM is then loaded in. [More info](https://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM)
+<br> 256B of instructions built into the CPU of the Game Boy. Used to initialise the console and compare the Nintendo logo in the Boot ROM to the Nintendo logo in the cartridge for copyright and legal reasons. During boot-up, this area is reserved for the Boot ROM located in the Game Boy's CPU. After boot-up, the normal memory in ROM is then loaded in. [More info](https://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM)
 
 **ROM Bank 0 (ROM0):**
-16KB of memory located on the cartridge. This is where the header and game code goes. However, since memory addresses $0000 - $00FF are reserved for the Boot ROM, we cannot use those. So we actually only have 16KB - 256B worth of usable memory. ROM0 is always accessible
+<br> 16KB of memory located on the cartridge. This is where the header and game code goes. However, since memory addresses $0000 - $00FF are reserved for the Boot ROM, we cannot use those. So we actually only have 16KB - 256B worth of usable memory. ROM0 is always accessible
 
 **ROM Bank 1 - n (ROMX):**
-ROMX is where the banks are. 16KB of memory located on the cartridge. This is where the game code goes. Larger games may be greater than 32KB, but the 8-bit CPU can only address up to 64KB of memory. To get around this, it is possible to map this 32KB of the memory address to different sections of the cartridge’s memory. For example, if we have a larger game that takes up 128KB, we cannot access all 128KB at the same time, but we can access 16KB - 256B in ROM0, and another swappable 16KB in ROMX. To switch banks, we init the bank value to [$2000]. 
+<br> ROMX is where the banks are. 16KB of memory located on the cartridge. This is where the game code goes. Larger games may be greater than 32KB, but the 8-bit CPU can only address up to 64KB of memory. To get around this, it is possible to map this 32KB of the memory address to different sections of the cartridge’s memory. For example, if we have a larger game that takes up 128KB, we cannot access all 128KB at the same time, but we can access 16KB - 256B in ROM0, and another swappable 16KB in ROMX. To switch banks, we init the bank value to [$2000]. 
 `ld [$2000], 1 ; go to bank 1`
 
 **Echo Work RAM:**
-A copy of the Work RAM. Any data in the Work RAM will be copied into this area and vice versa. Its purpose is unknown. Game programmers should NOT use these memory addresses.
+<br> A copy of the Work RAM. Any data in the Work RAM will be copied into this area and vice versa. Its purpose is unknown. Game programmers should NOT use these memory addresses.
 
 **References for the memory layout:**
 * https://gbdev.gg8.se/wiki/articles/Memory_Map
