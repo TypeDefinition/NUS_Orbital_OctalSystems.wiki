@@ -51,7 +51,7 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 <br>
 
 **Echo Work RAM:**
-<br> A copy of the Work RAM. Any data in the Work RAM will be copied into this area and vice versa. Its purpose is unknown. Game programmers should NOT use these memory addresses. Eg. If I write something in $C000 (starting address of WRAM), that data is going to be in $E000 too 
+<br> A copy of the Work RAM located at $E000 - $FDFF. Any data in the Work RAM will be copied into this area and vice versa. Its purpose is unknown. Game programmers should NOT use these memory addresses. Eg. If I write something in $C000 (starting address of WRAM), that data is going to be in $E000 (starting address of Echo WRAM) too.
 
 <br>
 
@@ -59,7 +59,7 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 * ROM is read-only memory, suited for codes or variables that are just for reading like storing the tilemap data, sprite data eg.
 * HRAM and WRAM, can be written to.
 * HRAM is smaller than WRAM but a lot faster, good for storing variables that are called in numerous places in the code.
-* Typically try placing variables in WRAM by default and move them to HRAM is got significant improvement.
+* Typically try placing variables in WRAM by default and move them to HRAM if there's a significant improvement.
 * Also during DMA transfer (transfer data to OAM), the CPU can only access HRAM.
 
 <br>
