@@ -55,7 +55,7 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 
 <br>
 
-**HRAM vs WRAM vs ROM**
+**HRAM vs WRAM vs ROM:**
 * ROM is read-only memory, suited for codes or variables that are just for reading like storing the tilemap data, sprite data eg.
 * HRAM and WRAM, can be written to.
 * HRAM is smaller than WRAM but a lot faster, good for storing variables that are called in numerous places in the code.
@@ -64,7 +64,7 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 
 <br>
 
-**Video Memory (VRAM)**
+**Video Memory (VRAM):**
 * 8kb, $8000 - $9FFF
 * Hold data on tiles and sprites patterns that are used to be constructed for the graphics shown on screen.
 * Also holds data to tell the Gameboy how to draw and where to the tiles on the background (draw the map eg.)
