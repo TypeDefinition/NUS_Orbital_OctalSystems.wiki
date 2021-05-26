@@ -65,23 +65,61 @@ TODO:: WRITE MORE ABT VRAM, HOW THE GRAPHICS IS ACCESS, PPU, HOW THINGS ARE REND
 * https://gbdev.io/pandocs/Rendering.html
 
 
+# How data is stored in VRAM
+
+**VRAM**
+* VRAM is 8kb, $8000 - $9FFF
+* Holds data on tiles and sprites patterns that are used to be constructed for the graphics shown on screen.
+* Also holds data to tell the Gameboy how to draw and where to the tiles on the background (draw the map eg.)
+* Can only be accessed (written and read) during VBLANK or HBLANK.
+* 4kb for Sprite tiles, 4kb for background tiles (overlaps with the sprite tiles), 1kb for background map ($9800-$9BFF), 1kb for window map ($9C00-$9FFF)
+
+**Tiles**
+* One tile is 8 pixels x 8 pixels, 16 bytes.
+* Since there is 4 colors, each pixel needs 2 bits to denote which color the pixel is.
+* Which is also why gameboy graphics are also called 2 bits per pixel (2bpp).
+* The tile data can be easily converted to the right format for it to be read using RGBDS. ```rgbgfx -o nameOfFile.2bpp nameOfFile.png```
+* [More on the graphics is formatted and read](https://www.huderlem.com/demos/gameboy2bpp.html#:~:text=There%20are%2064%20total%20pixels,represented%20using%20exactly%2016%20bytes): 
 
 
+**VRAM Tile Data Table**
+* Tile data table is stored in VRAM, location $8000-$97FF. Since each tile is 16 bytes, it can store 384 tiles. 
+* The tile data table contains the different tiles to be displayed.
+* When the gameboy wants to render images on screen, it goes to the tile data table, find the tiles needed, and then place them correctly onto the screen. For example, we want to display a house in the background, the gameboy would go the tile data table, look for the tiles that make up the house, and piece them together to display them in the game. (this is a very simplified explanation)
+* In the VRAM tile data table, part of the tiles are used for sprites, and the other part are used for background and window. There is some overlap between them.
+* Reason for the overlap is because of the tile ID. On the gameboy, 1 register (1 byte) is used to denote the tile ID (to know which tile to render at which location), thus, the tile ID can only be an 8-bit number so from 0 - 255 or -128 - 127.
+* For sprites, the tiles are at $8000-$8FFF.
+* For the background and window, the tiles are located at either $8000-$8FFF or $8800-$97FF. This can be set through the LCDF register flag.
+* $8800-$8FFF, can be accessed for sprites, background and window.
 
-**Screen Position**
+
+# Sprites
+
+**Rendering sprites**
+* Can either be 8x8 or 8x16
+* We can only have 40 sprites on screen at once, and 10 sprites per line.
+
+**Sprite draw priority**
 * 
 
-//they have attributes, the OAM has those attributes
+**Sprite attribute table (OAM)**
+* OAM RAM is located at $FE00-FE9F
+* It stores sprite attributes for each sprite.
+* Each sprite takes up 4 bytes in the OAM.
+* The attributes: Y position on screen, X position on screen, tile ID, and the flags.
+* The flags: Draw priority for background and window colors (bit 7), Y flip (bit 6), X flip (bit 5), and the palette number (bit 4).
+* Thus, because of this, we can only have a maximum of 40 sprites on screen at once.
+* _Please note that the X and Y position for the OAM should not be the same as the sprite's game world position as the pos in the OAM is more about the position on the screen. Screen position and world position are different._
+
+**Direct Memory Access (DMA transfer)**
+* We cannot access OAM unless it is VBlank or Hblank.
+
+
 //the very left of the screen, x pos 0x08, position y is 0x10 (16), cause there needs to be a way to scroll them in
 //priority 1, can draw in front of the background color 0, those
 //sprite will draw on top of another sprite if it has a smaller x pos
 //sprite and sprite priority is fixed, if sprite both same x pos, the one in lower number win, array in memory, the one that is earlier draws over the one that comes later
 //
 
-# How data is stored in VRAM
 
-8kb of VRAM
-
-# Sprites
-
-
+**Meta sprites**
