@@ -1,5 +1,3 @@
-### Coding
-
 <u> IDE </u>
 *  Download visual studio code
 *  Download the RGBDS Z80 language extension
