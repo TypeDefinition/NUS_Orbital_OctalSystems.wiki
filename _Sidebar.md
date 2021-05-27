@@ -7,7 +7,6 @@
 * [Interrupts](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Interrupts)
 * [Graphics](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Graphics)
 
-<br>
 
 ### **Code documentation**
 * [Game loop](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Game-loop-%5BCode-documentation%5D)
