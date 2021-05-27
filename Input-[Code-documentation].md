@@ -28,7 +28,9 @@ input.asm contains functions and variables that handles inputs.
 ```
 ; How to use the variables
    ld a, [wCurrentInputKeys/wNewlyInputKeys] ; get current/new inputs
-   bit PADB_START, a ; check if bit n of register a is not z for it to be pressed, this will set the z flag in the register f
+   bit n, a ; check bit n of register a, this will set the z flag in the register f. 
+                     ; if it is pressed, the z flag will be 0
+                     ; bit 0, a means checked the 0 bit of a. If the 0 bit of a is 1, which means button A is press, z flag will be 0
 ```
 </a>
 
