@@ -8,4 +8,4 @@
 <br>
 
 **Code documentation**
-* [Game loop](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Code-documentation---Game-loop)
+* [Game loop](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Game-loop-%5BCode-documentation%5D)
