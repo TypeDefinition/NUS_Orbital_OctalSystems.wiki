@@ -92,6 +92,7 @@ MainGameLoop:
 <a name = "VblankHandlerFunc"> **VBlankHandler Function:** </a>
 * It is called whenever there's a Vblank interrupt.
 * Handles and update OAM, along with anything related to VRAM's registers such as graphics, rendering, screen eg.
+* Huge warning: Updating the registers for screen scrolling has to be here, or else it might cause screen tearing.
 
 <br>
 
@@ -100,7 +101,7 @@ MainGameLoop:
 VBlankHandler:
          ; Clean data in OAM
          ; Update latest sprite data from shadowOAM in RAM to OAM
-         ; Update screen scrolling
+         ; Update screen scrolling.
 
     reti ; return to the next instruction before the interrupt is called
 ```
