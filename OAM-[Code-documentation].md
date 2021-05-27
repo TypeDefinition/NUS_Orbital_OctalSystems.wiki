@@ -9,6 +9,11 @@ oam.asm contains all codes, variables and logic related to transferring data to 
 * [OAM DMA, HRAM](#OAMDMA)
 
 <br>
+
+**References:**
+* https://gbdev.gg8.se/wiki/articles/OAM_DMA_tutorial
+
+<br>
 <a name = "ShadowOAMVar">
 
 ### **<u>SECTION "Shadow OAM Vars", WRAM0</u>**
@@ -85,6 +90,7 @@ DMARoutine:
   * [ResetOAM](#ResetOAM)
   * [ResetShawdowOAM](#ResetShawdowOAMFunc)
 
+<br>
 
 <a name = "ResetOAMFunc">
 
@@ -112,6 +118,23 @@ DMARoutine:
 <a name = "OAMDMA">
 
 ### **<u>SECTION "OAM DMA", HRAM </u>**
+* Located in HRAM
+* Contained a function, which is just the [DMARoutine](#DMARoutineFunc) copied into it.
+* Can be run during the DMA transfer process since it is in HRAM. Helps transfer data from wShadowOAM to the actual OAM.
+* Function:
+  * [hOAMDMA](#hOAMDMAFunc)
 
+<br>
+
+<a name = "hOAMDMAFunc">
+
+**hOAMDMA Function**
+* Call this function to update OAM.
+* Call during VBLank.
+```
+hOAMDMA::
+    ds DMARoutineEnd - DMARoutine ; Reserve space to copy the DMARoutineFunc to HRAM
+```
+</a>
 
 </a>
