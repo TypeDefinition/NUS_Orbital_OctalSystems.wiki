@@ -1,4 +1,37 @@
 //TODO:: talk about interrupts, initialisation, main and rst here?
+# initialisation.asm
+
+initialisation.asm will initialise everything needed before the main game loop, such as setting the address of the stack pointer register, copying the DMA function from RAM to HRAM, copying tile and sprite data to VRAM, setting up interrupts and the necessary flags for the game.
+
+<br>
+
+**<u> SECTION "Initialisation", ROM0 </u>**
+* Contains the codes and logic needed to initialise the game.
+* Located in ROM0.
+* Functions:
+  * [Initialise](#InitialiseFunc)
+
+<br> 
+
+<a name = "InitialiseFunc"> **Initialise Function:** </a>
+* Called at the start of the program by the instruction at $0100. ($0100 is the entry point for the codes on the Gameboy.)
+* Anything that needs to be initialised pre-game loop should be done here
+```
+; ---Initialise Logic---
+Initialise:
+    ld sp, $E000 ; initialise stack pointer to the end of WRAM 
+         ; copy DMA handling routine from RAM to HRAM
+         ; wait for VBLANK to shut off LCD and update VRAM
+         ; copy tiles and map data needed to VRAM
+         ; Initialise data for entities like player eg.
+         ; set more flags in the registers for interrupts and visuals
+         ; turn back the screen
+      ei ; enable interupts
+
+    jp MainGameLoop ; go to main game loop
+```
+<br> 
+
 
 # game_loop.asm
 
