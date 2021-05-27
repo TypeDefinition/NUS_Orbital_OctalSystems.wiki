@@ -3,9 +3,14 @@
 
 initialisation.asm will initialise everything needed before the main game loop, such as setting the address of the stack pointer register, copying the DMA function from RAM to HRAM, copying tile and sprite data to VRAM, setting up interrupts and the necessary flags for the game.
 
+**Sections in initialisation.asm:**
+* [Initialisation, ROM0](#Initialisation)
+
 <br>
 
-**<u> SECTION "Initialisation", ROM0 </u>**
+<a name = "Initialisation">
+
+### **<u> SECTION "Initialisation", ROM0 </u>**
 * Contains the codes and logic needed to initialise the game.
 * Located in ROM0.
 * Functions:
@@ -31,11 +36,16 @@ Initialise:
     jp MainGameLoop ; go to main game loop
 ```
 <br> 
-
+</a>
 
 # game_loop.asm
 
 game_loop.asm contains the logic for the [main game loop](#MainGame) and the logic to [handle Vblank interrupt](#VBlankInterrupt). Both the logic for the main game loop and Vblank interrupt is placed in ROM0.
+
+**Sections in game_loop.asm:**
+* [Main Game Loop, ROM0](#MainGame)
+* [VBlank Handler, ROM0](#VBlankInterrupt)
+
 
 <br>
 
