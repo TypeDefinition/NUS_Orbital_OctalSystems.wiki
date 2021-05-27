@@ -8,9 +8,9 @@ input.asm contains functions and variables that handles inputs.
 
 <br>
 
-**References:**
-* https://www.youtube.com/watch?v=ecTQVa42sJc
-* https://github.com/pinobatch/libbet/blob/cabe48bc4042338b9975cb32c2dbd0ee6640f31e/src/pads.z80#L61-L95
+**References and more info:**
+* A very informative video: https://www.youtube.com/watch?v=ecTQVa42sJc
+* [Code reference](https://github.com/pinobatch/libbet/blob/cabe48bc4042338b9975cb32c2dbd0ee6640f31e/src/pads.z80#L61-L95), credited to Damian Yerrick, github: pinobatch
 
 <br>
 
