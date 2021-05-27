@@ -1,5 +1,3 @@
-TODO:: WRITE MORE ABT VRAM, HOW THE GRAPHICS IS ACCESS, PPU, HOW THINGS ARE RENDERED, META SPRITES EG.
-
 # The Rendering Process
 
 **Pixel processing unit (PPU)**
