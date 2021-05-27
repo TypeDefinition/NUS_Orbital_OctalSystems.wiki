@@ -11,6 +11,7 @@
 ### **Code documentation**
 * [Game loop](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Game-loop-%5BCode-documentation%5D)
 * [OAM](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/OAM-%5BCode-documentation%5D)
+* [Input](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Input-%5BCode-documentation%5D)
 * Entities
   * Player
   * Projectiles
