@@ -6,7 +6,7 @@ oam.asm contains all codes, variables and logic related to transferring data to 
 * [Shadow OAM Vars, WRAM0](#ShadowOAMVar)
 * [OAM DMA Routine, ROM0](#OAMDMARoutine)
 * [Clear OAM, ROM0](#ClearOAM)
-* OAM DMA, HRAM
+* [OAM DMA, HRAM](#OAMDMA)
 
 <br>
 <a name = "ShadowOAMVar">
@@ -33,9 +33,10 @@ wShadowOAM::
 
 ### **<u>SECTION "OAM DMA Routine", ROM0</u>**
 * Here, we have the function for the DMA transfer process (move data from RAM to OAM during VBlank), along with the function to copy the function for the DMA transfer process to HRAM. As during the DMA transfer process, only the HRAM can be accessed.
+* Located in ROM0.
 * Functions:
-  * [DMARoutine](DMARoutineFunc)
-  * [CopyDMARoutine](CopyDMARoutineFunc)
+  * [DMARoutine](#DMARoutineFunc)
+  * [CopyDMARoutine](#CopyDMARoutineFunc)
 
 <br>
 
@@ -73,10 +74,44 @@ DMARoutine:
 
 </a>
 
-</br>
+<br>
 
 <a name = "ClearOAM">
 
+### **<u>SECTION "Clear OAM", ROM0</u>**
+* Functions to help clean the OAM and shadowOAM data.
+* Located at ROM0
+* Functions:
+  * [ResetOAM](#ResetOAM)
+  * [ResetShawdowOAM](#ResetShawdowOAMFunc)
+
+
+<a name = "ResetOAMFunc">
+
+**ResetOAM Function**
+* Just cleans up OAM by resetting all the data in OAM to 0.
+* This ensures that if there are any sprites that are not suppose to be there anymore (eg. it died), it'll be cleaned up and won't be shown on screen.
+* Should also be run once at initialisation as sometimes the OAM at the start have some trash values placed inside.
+* WARNING: Call during VBlank, since OAM can only be updated during VBlank.
+
+</a>
+
+<br>
+
+<a name = "ResetShawdowOAMFunc">
+
+**ResetShawdowOAM Function**
+* Just cleans up the data in wShadowOAM by resetting all the data in it to be 0.
+* Can be used anytime since wShadowOAM is in WRAM. Best to use when we are about to update wShadowOAM data for the sprites.
+
+</a>
+
+</a>
+
+<br>
+<a name = "OAMDMA">
+
+### **<u>SECTION "OAM DMA", HRAM </u>**
 
 
 </a>
