@@ -18,7 +18,14 @@
 <br>
 
 **Enabling interrupts**
-* 
+* The instruction `ei` enable interrupts, while the instruction `di` disable them.
+* We also need to write to $FFFF, which is the interrupt register, and write the flags for which interrupts we want to enable.
+```
+ld a, %00000001 | %00000100 ; flags for V-blank interrupt and timer interupt
+ld [$FFFF], a ; enable V-blank interrupt and timer interupt
+```
+
+<br>
 
 **More info on interrupts:**
 * Technical docs: https://gbdev.io/pandocs/Interrupts.html
