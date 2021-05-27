@@ -21,7 +21,7 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 | Memory address| Name | Description | Physical location |
 | ------------- | ---- | ----------- | ----------------- |
 | $0000 - $00FF | Bootstrap ROM | This is part of the 16kb ROM BANK 0, space is reserved for the Boot ROM. | CPU of Gameboy |
-| $0100 - $3FFF | ROM Bank 0 (ROM0) | 16kb ROM BANK 0. Read-only. Our codes generally go here. | Cartridge |
+| $0000 - $3FFF | ROM Bank 0 (ROM0) | 16kb ROM BANK 0. Read-only. Our codes generally go here. | Cartridge |
 | $4000 - $7FFF | ROM Bank 1 - n (ROMX) | 16kb ROM BANKX. Read-only. Our codes generally go here. | Cartridge |
 | $8000 - $9FFF | Video RAM (VRAM) | 8kb of VRAM. Hold patterns for tiles and sprites to show on the screen. | Built into Gameboy |
 | $A000 - $BFFF | External RAM (SRAM) | 8kb of external RAM. Store game saves. | Cartridge |
@@ -35,7 +35,7 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 <br>
 
 **Boot ROM:**
-<br> 256B of instructions built into the CPU of the Game Boy. Used to initialise the console and compare the Nintendo logo in the Boot ROM to the Nintendo logo in the cartridge for copyright and legal reasons. During boot-up, this area is reserved for the Boot ROM located in the Game Boy's CPU. After boot-up, the normal memory in ROM is then loaded in. [More info](https://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM)
+<br> 256B of instructions built into the CPU of the Game Boy. Used to initialise the console and compare the Nintendo logo in the Boot ROM to the Nintendo logo in the cartridge for copyright and legal reasons. During boot-up, this area is reserved for the Boot ROM located in the Game Boy's CPU. <u>After boot-up, the normal memory in ROM is then loaded in.</u> [More info](https://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM)
 
 <br>
 
