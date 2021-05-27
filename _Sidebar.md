@@ -1,3 +1,5 @@
+* [Intro](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki)
+
 **System information**
 * [Environment setup](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Environment-setup)
 * [Hardware and Memory](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Hardware-and-Memory)
