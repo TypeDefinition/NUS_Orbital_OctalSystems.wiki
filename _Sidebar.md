@@ -1,6 +1,6 @@
 * [Intro](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki)
 
-**System information**
+### **System information**
 * [Environment setup](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Environment-setup)
 * [Hardware and Memory](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Hardware-and-Memory)
 * [Coding on the Gameboy](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Coding-on-Gameboy)
@@ -9,6 +9,10 @@
 
 <br>
 
-**Code documentation**
+### **Code documentation**
 * [Game loop](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Game-loop-%5BCode-documentation%5D)
 * [OAM](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/OAM-%5BCode-documentation%5D)
+* Entities
+* Player
+* Projectiles
+* Enemies
