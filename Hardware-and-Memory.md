@@ -20,7 +20,7 @@ _Please note, that the term tiles and sprites are a little different. We'll go i
 
 | Memory address| Name | Description | Physical location |
 | ------------- | ---- | ----------- | ----------------- |
-| $0000 - $00FF | Bootstrap ROM | This is part of the 16kb ROM BANK 0, space is reserved for the Boot ROM. | CPU of Gameboy |
+| $0000 - $00FF | Bootstrap ROM* | This is part of the 16kb ROM BANK 0, space is reserved for the Boot ROM. | CPU of Gameboy |
 | $0000 - $3FFF | ROM Bank 0 (ROM0) | 16kb ROM BANK 0. Read-only. Our codes generally go here. | Cartridge |
 | $4000 - $7FFF | ROM Bank 1 - n (ROMX) | 16kb ROM BANKX. Read-only. Our codes generally go here. | Cartridge |
 | $8000 - $9FFF | Video RAM (VRAM) | 8kb of VRAM. Hold patterns for tiles and sprites to show on the screen. | Built into Gameboy |
