@@ -38,12 +38,12 @@ Initialise:
 <br> 
 </a>
 
-# game_loop.asm
+# update_loop.asm
 
-game_loop.asm contains the logic for the [main game loop](#MainGame) and the logic to [handle Vblank interrupt](#VBlankInterrupt). Both the logic for the main game loop and Vblank interrupt is placed in ROM0.
+update_loop.asm contains the logic for the [main game loop](#MainGame) and the logic to [handle Vblank interrupt](#VBlankInterrupt). Both the logic for the main game loop and Vblank interrupt is placed in ROM0.
 
 **Sections in game_loop.asm:**
-* [Main Game Loop, ROM0](#MainGame)
+* [Update Loop, ROM0](#UpdateLoop)
 * [VBlank Handler, ROM0](#VBlankInterrupt)
 
 
