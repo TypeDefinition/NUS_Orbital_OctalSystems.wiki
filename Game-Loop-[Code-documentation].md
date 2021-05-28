@@ -49,13 +49,13 @@ update_loop.asm contains the logic for the [main game loop](#MainGame) and the l
 
 <br>
 
-<a name = "MainGame">
+<a name = "Update Loop">
 
-### **<u> SECTION "Main Game Loop", ROM0 </u>**
+### **<u> SECTION "Update Loop", ROM0 </u>**
 * Contains the logic for the main game loop.
 * Located in ROM0.
 * Functions:
-  * [MainGameLoop](#MainGameLoopFunc)
+  * [UpdateLoop](#UpdateLoopFunc)
 
 <br> 
 
@@ -64,15 +64,15 @@ update_loop.asm contains the logic for the [main game loop](#MainGame) and the l
 * Currently handles the main game logic and calls the correct functions in this loop, such as calling functions to Update Player or inputs.
 
 ```
-; ---MainGameLoop Logic---
-MainGameLoop:
+; ---UpdateLoop Logic---
+UpdateLoop:
          ; Handle inputs 
          ; Game logic
          ; Clean shadowOAM data
          ; Update latest sprite data to shadowOAM
     halt ; save power, wait for vBlank interrupt
 
-    jr MainGameLoop ; repeat loop
+    jr UpdateLoop ; repeat loop
 ```
 
 </a>
