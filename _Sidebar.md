@@ -16,4 +16,4 @@
   * Player
   * Projectiles
   * Enemies
-    * [Ghpst](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Ghost-enemy)
+    * [Ghost enemy](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Ghost-enemy)
