@@ -15,6 +15,6 @@
 * Entities
   * Player
   * Projectiles
-  * Power-Ups
+  * [Power-Ups](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Power-Ups)
   * Enemies
     * [Ghost enemy](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Ghost-enemy)
