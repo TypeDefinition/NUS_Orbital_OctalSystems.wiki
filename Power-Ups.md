@@ -28,4 +28,6 @@ Increase Speed
 
 Damage increase
 * Player's damage output is more
+* Bullets will 'flash' when that happens
+* Players have a limited number of shots with the increased output.
 
