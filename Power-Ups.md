@@ -1,3 +1,9 @@
+**Power-Ups**
+* Size would be around 8x8 pixels
+* Would just be a small icon
+* Can be found scattered around the map
+* When player collide on it, will receive some sort of addition that will help them
+
 **Power-Ups List:**
 * Health
 * Temporary invincibility
