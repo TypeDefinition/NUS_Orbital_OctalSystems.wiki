@@ -122,7 +122,8 @@
 * The draw priority of the sprites are fixed. It cannot be changed with the sprite priority flag.
 * Sprites will draw on top of another sprite if it has a smaller x pos.
 * If sprite both same x pos, then it depends on who is drawn earlier.
-* The sprite draw priority flag, on the other hand, allows you to prioritise whether for the background or window colours to draw over the sprites. This allows for more depth effects.
+* The sprite draw priority flag, on the other hand, allows you to prioritise whether for the background or window colours to draw over the sprites. This allows for more depth effects. 
+* If priority bit = 1, then the sprite will be hidden behind the colours 1,2 and 3 of the background & window layer.
 
 <br>
 
