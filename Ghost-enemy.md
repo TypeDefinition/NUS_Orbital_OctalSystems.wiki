@@ -7,7 +7,7 @@ States:
 * Wake up state
 * Chase state
 * Order:
-  * Rest -> (player on same screen/panel) -> wake up -> after a few frames -> chase state
+  * Rest -> (player on same screen/panel for a short period of time) -> wake up -> after a few frames -> chase state
 
 Rest state
 * Will check if the player is on the same screen/scroll as it (within the screen resolution)
