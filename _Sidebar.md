@@ -19,3 +19,4 @@
   * [Power-Ups](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Power-Ups)
   * [Enemies](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Enemies)
     * [Ghost enemy](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Ghost-enemy)
+  * [Particle Effects](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Particle-Effects)
