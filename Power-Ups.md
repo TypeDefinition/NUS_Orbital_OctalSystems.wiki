@@ -26,8 +26,10 @@ Time increase
 Increase Speed
 * Make player move faster
 
-Damage increase
+Damage increase (Get a torpedo)
 * Player's damage output is more
-* Bullets will 'flash' when that happens
+* Player's projectile will be different when shot
 * Players have a limited number of shots with the increased output.
+* Able to hit enemies even when it's in 'protect' mode, such as being able to hit the turtle enemy when it is in its shell.
+
 
