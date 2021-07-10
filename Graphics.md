@@ -56,6 +56,9 @@
 * Background layer: 32 tiles x 32 tiles map. That's 256 pixels x 256 pixels. Since the viewport is only 160 pixels x 144 pixels, we can easily move the viewport around to see the other parts of the map by changing some registers. ScrollX ($FF43) and scrollY ($FF42) register. 
 * Sprite layer: We want to put our sprites here. Sprites can be position freely.
 
+**Screen Effects**
+* [Good intro, flappy boy game](http://voidptr.io/blog/2017/01/21/GameBoy.html)
+
 <br>
 
 **More info and references on rendering and graphics**
