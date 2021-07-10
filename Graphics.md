@@ -84,12 +84,12 @@
 <br>
 
 **VRAM Tile Data Table**
-* Tile data table is stored in VRAM, location $8000-$97FF. Since each tile is 16 bytes, it can store a total of 384 tiles. 
+* Tile data table is stored in VRAM, location $8000-$97FF. Since each tile is 16 bytes, it can store a total of **384** tiles.
 * The tile data table contains the different tiles to be displayed.
 * When the Gameboy wants to render images on screen, it goes to the tile data table, find the tiles needed, and then place them correctly onto the screen. For example, we want to display a house in the background, the Gameboy would go to the tile data table, look for the tiles that make up the house, and piece them together to display them in the game. (this is a very simplified explanation)
 * In the VRAM tile data table, part of the tiles are used for sprites, and the other part is used for background and window. There is some overlap between them.
 * Reason for the overlap is because of the tile ID. On the Gameboy, 1 register (1 byte) is used to denote the tile ID (to know which tile to render), thus, the tile ID can only be an 8-bit number so from 0 - 255 or -128 - 127.
-* For sprites, the tiles are at $8000-$8FFF.
+* For sprites, the tiles are at $8000-$8FFF. So you can have 256 sprite tiles.
 * For the background and window, the tiles are located at either $8000-$8FFF or $8800-$97FF. This can be set through the LCDF register flag.
 * $8800-$8FFF can be accessed for sprites, background and window.
 * [More on how it is stored](https://youtu.be/ZWQ0591PAxM). Although the video says it is for NES games, the logic still applies
