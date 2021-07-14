@@ -16,7 +16,7 @@ Default mode:
 Ram mode
 * Occurs when shark health is low
 * Will charge up for a short period of time before running in the last direction it was facing
-* It will stop after a short period of time, or if it collides onto a wall
+* It will charge a distance slightly beyond where the player was last at.
 * When it collides onto a wall it will be temporarily stunned
 * It will repeat this behavior for a certain amount of times. Afterwards, it will go to projectile barrage mode.
 * It is invulnerable during this period of time.
