@@ -6,7 +6,7 @@ Hammerhead Shark Enemy:
 Attack modes:
 1. In default mode, it will move and chase the player while firing projectiles occasionally.
 2. When its health is low, it goes to a berserk mode. It will interchange between ramming and shooting a barrage of projectiles.
-3. In ram mode, it will charge in the direction of the player for a short distance and will repeat this for a certain amount of time. It is invulnerable when it is in this mode. However, if it rams straight onto a wall, it will be temporary stunned.
+3. In ram mode, it will charge in the direction of the player for a short distance and will repeat this for a certain amount of time. It is invulnerable when it is in this mode. 
 4. In barrage projectile mode, it stays in 1 position and shoot out projectiles in all 4 directions.
 
 Default mode:
