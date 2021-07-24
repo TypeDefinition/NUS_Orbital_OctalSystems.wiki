@@ -18,8 +18,9 @@
   * Projectiles
   * [Power-Ups](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Power-Ups)
   * [Enemies](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Enemies)
+    * [Squid](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Squid-enemy)
     * [Turtle](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Turtle)
-    * [Ghost enemy](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Ghost-enemy)
+    * [Stingray](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Ghost-enemy)
     * [Pufferfish](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Pufferfish)
     * [Hammerhead shark, BOSS](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/%5BBOSS%5D-Hammerhead-shark)
   * [Particle Effects](https://github.com/TypeDefinition/NUS_Orbital_OctalSystems/wiki/Particle-Effects)
