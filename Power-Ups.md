@@ -25,6 +25,8 @@ Time increase
 
 Increase Speed
 * Make player move faster
+* Player sprite will change when the effect is in place
+* When the effect is about to run out, player sprite will flicker between the speed and default version as a signal
 
 Damage increase (Get a torpedo)
 * Player's damage output is more
